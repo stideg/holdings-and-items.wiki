@@ -3,5 +3,5 @@ Bibframe 2.0 förslag på beståndsredovisning utifrån klassen "Item". ![](http
 
 Viktig info om items att börja med. ![](https://github.com/stideg/holdings-and-items/blob/master/Item-first-info.jpg)
 
-Exempelposter i bibframe version 2.0 
+Exempelposter i bibframe version 2.0 [examples-bf.ttl](https://github.com/stideg/holdings-and-items/blob/master/examples-bf.ttl)
 Exempelposter i schema.org
