@@ -5,4 +5,4 @@ Viktig info om items att börja med. ![](https://github.com/stideg/holdings-and-
 
 [Exempelposter i bibframe version 2.0](https://github.com/stideg/holdings-and-items/blob/master/examples-bf.ttl)
 
-[Exempelposter i schema.org] (https://github.com/)
+[Exempelposter i schema.org] (https://github.com/stideg/holdings-and-items/blob/master/examples-schemaorg.ttl)
