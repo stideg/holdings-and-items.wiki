@@ -11,6 +11,8 @@ Viktig info om items att börja med. ![](https://github.com/stideg/holdings-and-
 
 [whelk-core - marcframe] (https://github.com/libris/whelk-core/blob/develop/src/main/resources/ext/marcframe.json)
 
+[Libris definitions] (https://github.com/libris/definitions/blob/develop/source/vocab/generated.ttl)
+
 [Elisabets sida om "status"] (https://github.com/ebengtsson/docs/blob/master/circulation.ttl)
 
 [Diskussion på Bibframe, November 2015, punkt 18 "Properties of Item proposal"] (http://listserv.loc.gov/cgi-bin/wa?A1=ind1511&L=bibframe)
